@@ -1,0 +1,62 @@
+# Python cache/build files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+m4r_venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Model checkpoints and generated experiment outputs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.pkl
+*.joblib
+
+# Sensor experiment outputs
+long_horizon_results/
+results_qknorm/
+results_masspenalty/
+report_figs/
+smoke_results/
+
+# Hallucination experiment outputs
+feature_cache/
+results_llama/
+results_phi35/
+hallucination_results/
+wandb/
+
+# HuggingFace/cache directories, if created locally
+.cache/
+huggingface/
+hf_cache/
+
+# Large/generated tables
+*.csv
+*.jsonl

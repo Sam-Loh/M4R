@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# Optional: required only for --use-4bit quantised inference.
+# This is best installed on Linux/CUDA setups; it may be awkward on Windows.
+# Install the correct PyTorch CUDA wheel before installing this file.
+bitsandbytes>=0.43.0
